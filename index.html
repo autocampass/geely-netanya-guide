@@ -22,7 +22,7 @@ a{color:inherit}
 button{font-family:inherit}
 .wrap{width:min(1120px,100%);margin:auto;padding:20px 16px 90px}
 .hero{position:relative;padding:26px 18px 18px;border:1px solid var(--line);background:rgba(17,24,39,.70);backdrop-filter:blur(14px);border-radius:28px;box-shadow:var(--shadow);overflow:hidden}
-.hero:before{content:"";position:absolute;inset:-60px auto auto -50px;width:180px;height:180px;background:rgba(36,211,238,.16);filter:blur(8px);border-radius:50%}
+.hero:before{content:"";position:absolute;inset:-60px auto auto -50px;width:180px;height:180px;background:rgba(36,211,238,.16);filter:blur(80px);border-radius:50%}
 .logo{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
 .logoMark{font-size:15px;letter-spacing:.08em;color:#dbeafe;border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:rgba(255,255,255,.05)}
 .badge{font-size:13px;color:#c4b5fd;background:rgba(120,87,255,.16);border:1px solid rgba(120,87,255,.35);padding:8px 12px;border-radius:999px;white-space:nowrap}
@@ -69,9 +69,9 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}
   <section class="hero">
     <div class="logo"><div class="logoMark">GEELY</div><div class="badge">מרכז הדרכה ללקוחות</div></div>
     <h1>מרכז ההדרכה של Geely</h1>
-    <p class="sub">בחרו דגם, מצאו את הסרטון הרלוונטי וצפו ישירות ביוטיוב או בתוך הדף. מתאים במיוחד למסירת רכב והסבר מהיר ללקוח.</p>
+    <p class="sub">בחרו דגם, מצאו את הסרטון הרלוונטי וצפו ישירות ביוטיוב או בתוך הדף.</p>
     <div id="installBox" class="install">
-      📱 לגישה מהירה: אפשר להוסיף את הדף למסך הבית. באייפון: שיתוף ← הוסף למסך הבית. באנדרואיד: ⋮ ← הוסף למסך הבית.
+      📱 לגישה מהירה: אפשר להוסיף את הדף למסך הבית. (באייפון: שיתוף ← הוסף למסך הבית. | באנדרואיד: ⋮ ← הוסף למסך הבית)
     </div>
     <div class="modelGrid" id="modelGrid"></div>
   </section>
@@ -86,7 +86,7 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}
 
 <footer class="footer">
   <div class="footerInner">
-    <div class="footText">נבנה עבור לקוחות GEELY נתניה</div>
+    <div class="footText">פותח ע"י אלעד פרידברג"</div>
     <a class="wa" href="https://wa.me/972547906800?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%A2%D7%96%D7%A8%D7%94%20%D7%A2%D7%9D%20%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%94%D7%A8%D7%9B%D7%91%20%D7%A9%D7%9C%20Geely" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
 </footer>
@@ -259,7 +259,9 @@ const DATA = {
       "url": "https://www.youtube.com/watch?v=2cALJzIBZss"
     }
   ],
-  "Geometry C": []
+    "Geometry C": [
+
+    ]
 };
 const modelLabels = {"EX5":"EX5", "STARRAY EM-i":"STARRAY EM-i", "New Geometry C":"New Geometry C", "Geometry C":"Geometry C"};
 let currentModel = localStorage.getItem('geelyModel') || 'EX5';
